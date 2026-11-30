@@ -4,8 +4,6 @@ The public website for [LokalVoice](https://lokaloptima.dev/lokalvoice/), a loca
 
 The application source lives separately in the private `LokalOptima/lokalvoice-app` repository. This repository contains only the website and its assets.
 
-<img width="276" height="237" alt="LokalVoice menu" src="docs/dark/menu-ready.png" />
-
 ## Edit and preview
 
 Edit the files in `docs/` directly. `index.html` holds the page, `site.css` its layout, and `animations.css` and `animations.js` the two animations. The images are in `docs/dark/`, with the logo in `docs/logo.png`. Both purchase buttons currently open `coming-soon.html`.
