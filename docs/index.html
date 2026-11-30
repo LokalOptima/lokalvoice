@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Local dictation for macOS. Tap a shortcut, speak, and paste. Custom replacements, saved transcripts and audio-file transcription. €4.99, paid once.">
+<title>LokalVoice — Local dictation</title>
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#"><img src="logo.png" width="34" height="34" alt="">LokalVoice</a>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <h1>one Shortcut <br> + your Voice.<br></h1>
+      <p>Tap <kbd>Right Option</kbd>, speak, and tap again. <a href="https://huggingface.co/FluidInference/parakeet-ultra-coreml">Parakeet Ultra</a> transcribes on your Mac and pastes where you’re writing. <br> <a href="https://huggingface.co/superwhisper/s1-mini">S1-mini by Superwhisper</a> cleans up your speech (optional, English only).</p>
+      <a class="download" href="coming-soon.html">
+        <span><strong>Buy for €4.99</strong><small>Requires: Apple silicon · macOS 14 or later</small></span>
+      </a>
+    </div>
+    <div class="stage">
+      <div class="stream" role="img" aria-label="Speech turning into the text “Can you send me the report by 6?”, “So let’s meet on Thursday at 3.” and “So I think we should ship it on Monday the 15th.”"></div>
+    </div>
+  </section>
+  <section class="why" aria-labelledby="why-title">
+    <h2 id="why-title">Why LokalVoice?</h2>
+    <p>I wanted a simple dictation app that I’d enjoy using every day. With local models that balance accuracy with speed. So I built one, and made a dedicated cleanup engine to keep the wait short. The aim is to do one thing and do it well. And no subscription.</p>
+  </section>
+  <section class="feature">
+    <h2>Transcribe your voice with the Apple Neural Engine.</h2>
+    <div>
+      <ul>
+        <li>25 European languages, detected automatically.</li>
+        <li>Search and copy your saved dictations.</li>
+        <li>Drop audio files onto the window to transcribe them locally.</li>
+      </ul>
+    </div>
+    <div class="screen"><img src="dark/transcripts.png" width="776" height="498" alt="The Transcripts window: dictations listed by day beside the text of the selected one"></div>
+  </section>
+  <section class="feature cleanup">
+    <h2>Clean Up your speech in less than a tenth of a second</h2>
+    <div class="feature-copy">
+      <ul>
+        <li>Remove fillers and false starts.</li>
+        <li>Apply spoken corrections and format punctuation and numbers.</li>
+        <li>Clean up while you speak, with our custom Metal engine.</li>
+      </ul>
+      <p class="feature-note">Optional. English dictation only.</p>
+      <div class="edits" role="img" aria-label="Spoken sentences edited into written ones by S1-mini"></div>
+    </div>
+    <div class="screen"><img src="dark/menu-cleanup.png" width="276" height="237" alt="The menu with Clean up dictation turned on"></div>
+  </section>
+  <section class="feature">
+    <h2>Custom Dictionary.</h2>
+    <div>
+      <ul>
+        <li>Correct recurring mishearings of names and technical terms.</li>
+        <li>Add several spellings for the same replacement.</li>
+        <li>Turn “my email address” into the text you want.</li>
+      </ul>
+    </div>
+    <div class="screen"><img src="dark/dictionary.png" width="776" height="448" alt="Sample replacements for Core ML, GitHub and an email address"></div>
+  </section>
+  <section class="feature">
+    <h2>Pay once. Use forever.</h2>
+    <div>
+                    <p>€4.99, that's it.<br>No subscription and no account.</p>
+      <a class="download" href="coming-soon.html"><span><strong>Buy for €4.99</strong><small> Requires: Apple silicon · macOS 14 or later</small></span></a>
+    </div>
+    <dl class="facts">
+      <dt>Languages</dt><dd>25 European languages, detected as you speak. Clean Up is English only.</dd>
+      <dt>Downloads</dt><dd>The speech model, 632 MB, on first launch. <br>The Clean Up model, 1.5 GB (optional).</dd>
+      <dt>Privacy</dt><dd>Audio and transcripts stay on your Mac.<br>You only need internet to download its models once.</dd>
+      <dt>License</dt><dd>For one person, on all of their Macs, including for work.</dd>
+      <dt>Updates</dt><dd>You buy the app as it is today. Updates may follow, but aren’t promised.</dd>
+    </dl>
+  </section>
+</main>
+<script src="animations.js"></script>
+</body>
+</html>

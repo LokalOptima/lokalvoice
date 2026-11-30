@@ -1,0 +1,58 @@
+:root{color-scheme:dark;--bg:#0b1220;--text:#edf2fa;--muted:#9baac0;--line:#243248;--panel:#111c2f;--accent:#bfe487;--struck:#56637a;--edit:#a3e635}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+/* A faint grid of dots in the margins beside the content, fading out before it. */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;--band:min(340px,calc((100vw - 1040px) / 2));background:radial-gradient(circle,rgba(140,166,199,.2) 1px,transparent 1.6px) 0 0/12px 12px;-webkit-mask-image:linear-gradient(90deg,#000,#000 calc(var(--band) * .55),transparent var(--band),transparent calc(100% - var(--band)),#000 calc(100% - var(--band) * .55));mask-image:linear-gradient(90deg,#000,#000 calc(var(--band) * .55),transparent var(--band),transparent calc(100% - var(--band)),#000 calc(100% - var(--band) * .55))}
+img{display:block;max-width:100%;height:auto;object-fit:contain}
+header,main{width:min(1040px,calc(100% - 48px));margin:auto}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-size:21px;font-weight:600;letter-spacing:-.6px;text-decoration:none}
+.brand img{width:56px;height:56px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;align-items:center;padding:32px 0 64px}
+h1{font-size:clamp(43px,5.7vw,66px);font-weight:550;letter-spacing:-2.8px;line-height:1.06;margin:20px 0 22px}
+h1 span{color:var(--muted)}
+.hero p{font-size:16px;max-width:475px;color:var(--muted);margin:0 0 38px;line-height:1.7}
+kbd{font:inherit;color:var(--text)}
+.download{display:inline-flex;align-items:center;background:var(--accent);color:#152014;padding:11px 20px;border-radius:9px;line-height:1.25;text-decoration:none}
+.download:hover{filter:brightness(1.07)}
+.download strong{display:block;font-size:14px;font-weight:650}
+.download small{display:block;font-size:11px;font-weight:500;opacity:.72}
+.hero>div{min-width:0}
+.why{padding:32px 0 36px;border-top:1px solid var(--line)}
+.why h2{font-size:27px;font-weight:550;line-height:1.2;letter-spacing:-.5px;margin:0 0 16px}
+.why p{font-size:16px;line-height:1.7;color:var(--muted);max-width:80ch;margin:0;text-wrap:pretty}
+.feature{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);align-items:start;column-gap:65px;padding:52px 0;border-top:1px solid var(--line)}
+.feature>h2{grid-column:1/-1}
+.feature h2{font-size:39px;font-weight:550;line-height:1.2;letter-spacing:-.9px;margin:12px 0 28px;text-wrap:balance}
+.feature p,.feature ul{font-size:15px;line-height:1.7;color:var(--muted);margin:0;text-wrap:pretty}
+.feature ul{padding-left:1.2em}
+.feature li+li{margin-top:10px}
+.feature li::marker{color:var(--accent)}
+.feature .feature-note{font-size:14px;margin-top:16px}
+.screen{min-width:0;width:fit-content;max-width:100%;justify-self:center;display:flex;align-items:center;justify-content:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.screen img{max-width:100%;height:auto;flex:none}
+.feature .download{margin-top:28px}
+.facts{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:14px 32px;font-size:15px;line-height:1.7}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0;max-width:440px}
+/* Clean Up: the screenshot at the column's right edge, so the text and its animation get the rest. The
+   animation sits at the foot of the text column, level with the screenshot's lower edge, beside a large
+   opening quotation mark; it holds the two lines the longest sentence wraps to, four on a phone. */
+.feature.cleanup{grid-template-columns:1fr auto}
+.feature.cleanup>.feature-copy{align-self:stretch;display:flex;flex-direction:column}
+.feature.cleanup p{margin-bottom:32px}
+.feature.cleanup .edits{margin-top:auto}
+@media(max-width:549px){.edits{height:calc(6.8em + 8px)}}
+.feature.cleanup .screen{justify-self:end}
+@media(max-width:900px){.feature{grid-template-columns:1fr;gap:24px}.feature.cleanup{grid-template-columns:1fr}.feature.cleanup .screen{justify-self:center}}
+@media(max-width:700px){header,main{width:calc(100% - 36px)}.stage{height:180px}.edits{font-size:15px}.edits::before{font-size:72px;top:-5px;left:-3px}.edits .line,.edits .still{inset:4px 0 0 42px}header{height:74px}.hero{grid-template-columns:1fr;gap:32px;padding:46px 0}h1{letter-spacing:-2px}.hero p{max-width:440px}.feature{grid-template-columns:1fr;gap:24px;padding:36px 0}.screen{padding:10px}.feature h2{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.coming-soon main{padding:96px 0 120px}
+.coming-soon h1{font-size:clamp(48px,7vw,80px);margin:0 0 24px;color:var(--accent)}
+.coming-soon p{font-size:17px;line-height:1.7;color:var(--muted);max-width:440px;margin:0 0 28px}
+.coming-soon .home{font-size:15px;font-weight:550;text-decoration:none}
+.coming-soon .home:hover{text-decoration:underline}
+@media(max-width:700px){.why{padding:28px 0}.why h2{font-size:24px}.coming-soon main{padding:64px 0 88px}}

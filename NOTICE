@@ -1,0 +1,14 @@
+LokalVoice website
+
+Copyright (c) 2026 lfrati. Original website source, text and artwork are covered by LICENSE.
+
+IBM Plex Mono fonts, included in docs/fonts/
+    Copyright IBM Corp. Distributed under the SIL Open Font License 1.1.
+    The complete license is docs/fonts/ibm-plex-mono-LICENSE.txt.
+
+Models named on the website, not distributed in this repository
+    Parakeet Ultra, including FluidInference's Core ML conversion:
+    https://huggingface.co/FluidInference/parakeet-ultra-coreml
+
+    S1-mini by Superwhisper:
+    https://huggingface.co/superwhisper/s1-mini

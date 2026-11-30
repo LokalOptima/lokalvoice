@@ -1,0 +1,28 @@
+{
+  "uiSourceSHA256": "b847c7158e3925fb7ef34cdff4e8ebcb931cb423cfe991f653d20bc19a08d0d6",
+  "macOS": "15.8.2",
+  "appearance": "dark",
+  "scale": 2,
+  "images": {
+    "dictionary.png": {
+      "width": 776,
+      "height": 448,
+      "sha256": "26fd8d3c4b0eb42543683d18296ec67cbe3bc34bacd36843b70330138b45b8e1"
+    },
+    "menu-cleanup.png": {
+      "width": 276,
+      "height": 237,
+      "sha256": "f915867a8f8639fceddaeea22b447dc23b6e6725970d8c2b118b97658622016b"
+    },
+    "menu-ready.png": {
+      "width": 276,
+      "height": 237,
+      "sha256": "3648f538ec119800562dace8fd1a257c083d014582051dd04fd042c2eea611c5"
+    },
+    "transcripts.png": {
+      "width": 776,
+      "height": 498,
+      "sha256": "d81dea5986b4467574e9329da66a8ae2f24e41814277734ea565a1c46b25cfec"
+    }
+  }
+}
